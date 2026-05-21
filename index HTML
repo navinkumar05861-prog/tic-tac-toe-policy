@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Tic Tac Toe Pro By Navin</title>
+    <style>
+        body{font-family:Arial;padding:20px;line-height:1.6;max-width:800px;margin:auto;background:#fff;color:#333}
+        h1{color:#FF6B35;border-bottom:3px solid #FF6B35;padding-bottom:10px}
+        h2{color:#222;margin-top:30px;font-size:18px}
+        .box{background:#f5f5f5;padding:15px;border-left:4px solid #FF6B35;margin:20px 0}
+    </style>
+</head>
+<body>
+    <h1>Privacy Policy for Tic Tac Toe Pro By Navin</h1>
+    
+    <div class="box">
+        <strong>Last Updated:</strong> May 21, 2026<br>
+        <strong>Developer:</strong> Navin Kumar
+    </div>
+
+    <h2>1. Information Collection</h2>
+    <p>Tic Tac Toe Pro By Navin does NOT collect, store, use, or share any personal information from users. The game works completely offline and all data remains on your device.</p>
+
+    <h2>2. Permissions Required</h2>
+    <p>This application does not request access to Camera, Microphone, Location, Contacts, Storage, or any other sensitive device permissions.</p>
+
+    <h2>3. Third-Party Services</h2>
+    <p>We do not use any third-party analytics, advertising networks, crash reporting tools, or social media SDKs. No data is transmitted to external servers.</p>
+
+    <h2>4. Children's Privacy</h2>
+    <p>Our game is suitable for all ages. We do not knowingly collect any personal information from children under 13 years of age.</p>
+
+    <h2>5. Changes to Policy</h2>
+    <p>Any updates to this Privacy Policy will be posted on this page with a revised date.</p>
+
+    <h2>6. Contact Information</h2>
+    <p>For questions about this Privacy Policy, please contact us at:<br>
+    <strong>Email:</strong> navinkumar05861@gmail.com</p>
+    
+    <br><p><em>Effective Date: May 21, 2026</em></p>
+</body>
+</html>
